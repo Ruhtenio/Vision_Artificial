@@ -1,0 +1,8 @@
+opencv-python>=4.8.0
+numpy>=1.24.0
+colorama>=0.4.6
+
+# Needed for --estimator midas
+torch>=2.0.0
+torchvision>=0.15.0
+timm>=0.9.0
